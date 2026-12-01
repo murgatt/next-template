@@ -41,7 +41,7 @@
     "eslint-plugin-unused-imports": "4.4.1",
     "jsdom": "31.0.1",
     "postcss": "8.5.23",
-    "prettier": "3.9.6",
+    "prettier": "3.10.1",
     "prettier-plugin-tailwindcss": "0.8.0",
     "tailwindcss": "4.3.3",
     "typescript": "6.0.3",
